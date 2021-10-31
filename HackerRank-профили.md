@@ -1,5 +1,4 @@
 | Име|Фамилия|Профил|
-|-----------|---------------------------|---------------------------|
 |Aleksandar                 |Bozhinov                   |                           |
 |Aleksandar                 |Georgiev                   |                           |
 |Aleksandar           |Markovski                       |                           |
