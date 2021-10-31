@@ -1,4 +1,4 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Име                        | Профил                    |
+| -------------------------- | ------------------------- |
+| Aleksandar A. Bozhinov     |                           |
+| Aleksandar R. Georgiev     |                           |
