@@ -1,11 +1,27 @@
 | Име                        | Фамилия                   | Профил                    |
-| -------------------------- | ------------------------- | ------------------------- |
-| Aleksandar                 |Bozhinov                   |                           |
-| Aleksandar R. Georgiev     |                           |                           |
-| Aleksandar V. Markovski    |                           |                           |
-| Aleksandra V. Aleksandrova |                           |                           |
-| Andrey V. Ivanov           |                           |                           |
-| Atanas A. Atanasov         |                           |                           |
+|----------------------------|---------------------------|---------------------------|
+|Aleksandar                 |Bozhinov                   |                           |
+|Aleksandar                 |Georgiev                   |                           |
+|Aleksandar           |Markovski                       |                           |
+|Aleksandra  |Aleksandrova                            |                           |
+|Andrey |    Ivanov                                  |                           |
+|Atanas |       Atanasov                             |                           |
+|Bozhidar|Popnikolov||
+|Danail |Stoilov||
+|Georgi |Stanachkov||
+|Georgi |Yanakiev||
+|Hristiyan |Todorov||
+|Ivona |Valcheva||
+|Kaloyan |Chakarov||
+|Kayra |Boyadzhieva||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
 ||||
 ||||
 ||||
